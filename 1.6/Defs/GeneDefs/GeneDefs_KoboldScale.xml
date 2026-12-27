@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<GeneDef>
+		<defName>Pixayo_KoboldScale</defName>
+		<label>kobold scale</label>
+		<description>minor protection</description>
+		<iconPath>UI/GeneIcons/Gene_KoboldScale</iconPath>
+		<biostatCpx>1</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<displayCategory>Miscellaneous</displayCategory>
+		<displayOrderInCategory>0</displayOrderInCategory>
+		
+		<exclusionTags>
+			<li>Skin</li>
+		</exclusionTags>
+		<statOffsets>
+			<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+		</statOffsets>
+		<missingGeneRomanceChanceFactor>0.2</missingGeneRomanceChanceFactor>
+	</GeneDef>
+
+</Defs>

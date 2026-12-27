@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<GeneDef>
+		<defName>Pixayo_KoboldClaws</defName>
+		<label>kobold claws</label>
+		<description>for mining and cutting</description>
+		<iconPath>UI/GeneIcons/Gene_KoboldClaws</iconPath>
+		<biostatCpx>1</biostatCpx>
+		<biostatMet>-1</biostatMet>
+		<displayCategory>Miscellaneous</displayCategory>
+		<displayOrderInCategory>0</displayOrderInCategory>
+		
+		<customEffectDescriptions>
+			<li>Causes cuts when using unarmed attacks.</li>
+		</customEffectDescriptions>
+		<capMods>
+			<li>
+				<capacity>Manipulation</capacity>
+				<postFactor>0.95</postFactor>
+			</li>
+		</capMods>
+		
+		<modExtensions>
+			<li Class="VEF.Genes.GeneExtension">
+				<hediffsToBodyParts>
+					<li>
+						<hediff>Pixayo_KoboldClaws</hediff>
+						<bodyparts>
+							<li>Hand</li>
+							<li>Hand</li>
+						</bodyparts>
+					</li>
+				</hediffsToBodyParts>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+</Defs>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<GeneDef>
+		<defName>Pixayo_Small</defName>
+		<label>small</label>
+		<description>Carriers of this gene have a smaller body size than usual. This has its advantages and disadvantages.</description>
+		<iconPath>UI/GeneIcons/Gene_Scale</iconPath>
+		<biostatCpx>1</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<displayCategory>Miscellaneous</displayCategory>
+		<displayOrderInCategory>0</displayOrderInCategory>
+		<exclusionTags>
+			<li>BodySize</li>
+		</exclusionTags>
+		<statFactors>
+			<Mass>0.8</Mass>
+			<MeatAmount>0.8</MeatAmount>
+			<LeatherAmount>0.8</LeatherAmount>
+			<MeleeHitChance>0.8</MeleeHitChance>
+			<MeleeDodgeChance>1.1</MeleeDodgeChance>
+			<CarryingCapacity>0.9</CarryingCapacity>
+			<VEF_CosmeticBodySize_Multiplier>0.8</VEF_CosmeticBodySize_Multiplier>
+		</statFactors>
+		
+		<selectionWeight>0</selectionWeight>
+	</GeneDef>
+
+</Defs>
