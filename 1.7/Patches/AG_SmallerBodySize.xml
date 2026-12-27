@@ -4,8 +4,11 @@
     <mods>
       <li>sarg.alphagenes</li>
     </mods>
-    <match Class="PatchOperationRemove">
+    <match Class="PatchOperationReplace">
       <xpath>/Defs/XenotypeDef[defName="Pixayo_Kobold"]/genes/li[text()="Pixayo_Smaller"]</xpath>
+      <value>
+        <li>AG_SmallerBodySize</li>
+      </value>
     </match>
   </Operation>
 </Patch>

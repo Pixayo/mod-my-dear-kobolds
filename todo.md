@@ -8,7 +8,7 @@
     - [x] Faction
     - [x] Xenotype
 - Genes:
-    - [ ] small
+    - [x] smaller (with AG patch)
     - [ ] kobold claws
     - [x] kobold scales
 - Cosmetics Genes: 

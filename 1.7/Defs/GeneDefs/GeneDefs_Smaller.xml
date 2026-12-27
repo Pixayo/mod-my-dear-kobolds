@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<!-- Will be removed if modlist contains Alpha Genes -->
+	<!-- Will be replaced if modlist contains Alpha Genes -->
 
 	<GeneDef>
 		<defName>Pixayo_Smaller</defName>
-		<label>small</label>
+		<label>smaller</label>
 		<description>Carriers of this gene have a smaller body size than usual. This has its advantages and disadvantages.</description>
-		<iconPath>UI/GeneIcons/Gene_Scale</iconPath>
+		<iconPath>UI/GeneIcons/Gene_KoboldScale</iconPath>
 		<biostatCpx>1</biostatCpx>
-		<biostatMet>0</biostatMet>
+		<biostatMet>-1</biostatMet>
 		<displayCategory>Miscellaneous</displayCategory>
 		<displayOrderInCategory>300</displayOrderInCategory>
 		<exclusionTags>

@@ -11,10 +11,10 @@
     <inheritable>true</inheritable>
     <combatPowerFactor>1.0</combatPowerFactor>
     <genes>
-      <li MayRequire="sarg.alphagenes">AG_SmallerBodySize</li>
+      <!-- patch: AG_SmallerBodySize -->
       <li>Pixayo_Smaller</li>
-      <li>Pixayo_KoboldScale</li>
       <li>Pixayo_KoboldClaws</li>
+      <li>VRESaurids_ScaleSkin</li>
       <li>VRESaurids_ColdBlooded</li>
       <li>VRESaurids_Pheromones</li>
 			<li>VRESaurids_Oviparous</li>
