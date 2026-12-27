@@ -9,14 +9,12 @@
     - [x] Xenotype
 - Genes:
     - [x] smaller (with AG patch)
-    - [ ] kobold claws
+    - [x] kobold claws
     - [x] kobold scales
 - Cosmetics Genes: 
     - [ ] tail
     - [ ] horns
     - [ ] ears
-    - [ ] skin
-    - [ ] head
 
 ## Notes
 
