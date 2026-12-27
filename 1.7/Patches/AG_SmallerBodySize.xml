@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>sarg.alphagenes</li>
+    </mods>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/XenotypeDef[defName="Pixayo_Kobold"]/genes/li[text()="Pixayo_Smaller"]</xpath>
+    </match>
+  </Operation>
+</Patch>

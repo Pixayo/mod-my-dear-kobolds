@@ -1,26 +1,31 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
+	<!-- Will be removed if modlist contains Alpha Genes -->
+
 	<GeneDef>
-		<defName>Pixayo_Small</defName>
+		<defName>Pixayo_Smaller</defName>
 		<label>small</label>
 		<description>Carriers of this gene have a smaller body size than usual. This has its advantages and disadvantages.</description>
 		<iconPath>UI/GeneIcons/Gene_Scale</iconPath>
 		<biostatCpx>1</biostatCpx>
 		<biostatMet>0</biostatMet>
 		<displayCategory>Miscellaneous</displayCategory>
-		<displayOrderInCategory>0</displayOrderInCategory>
+		<displayOrderInCategory>300</displayOrderInCategory>
 		<exclusionTags>
 			<li>BodySize</li>
 		</exclusionTags>
 		<statFactors>
-			<Mass>0.8</Mass>
-			<MeatAmount>0.8</MeatAmount>
-			<LeatherAmount>0.8</LeatherAmount>
-			<MeleeHitChance>0.8</MeleeHitChance>
+			<MoveSpeed>1.2</MoveSpeed>
+			<Mass>0.75</Mass>
+			<MeatAmount>0.5</MeatAmount>
+			<LeatherAmount>0.5</LeatherAmount>
+			<WorkSpeedGlobal>1.1</WorkSpeedGlobal>
+			<HuntingStealth>1.2</HuntingStealth>
+			<MeleeHitChance>0.6</MeleeHitChance>
 			<MeleeDodgeChance>1.1</MeleeDodgeChance>
-			<CarryingCapacity>0.9</CarryingCapacity>
-			<VEF_CosmeticBodySize_Multiplier>0.8</VEF_CosmeticBodySize_Multiplier>
+			<CarryingCapacity>0.75</CarryingCapacity>
+			<VEF_CosmeticBodySize_Multiplier>0.75</VEF_CosmeticBodySize_Multiplier>
 		</statFactors>
 		
 		<selectionWeight>0</selectionWeight>
