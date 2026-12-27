@@ -2,10 +2,10 @@
 <Patch>
   <Operation Class="PatchOperationFindMod">
     <mods>
-      <li>sarg.alphagenes</li>
+      <li>Alpha Genes</li>
     </mods>
     <match Class="PatchOperationReplace">
-      <xpath>/Defs/XenotypeDef[defName="Pixayo_Kobold"]/genes/li[text()="Pixayo_Smaller"]</xpath>
+      <xpath>/Defs/XenotypeDef[defName="Pixayo_Kobold"]/genes/li[text()="Pixayo_SmallerBodySize"]</xpath>
       <value>
         <li>AG_SmallerBodySize</li>
       </value>

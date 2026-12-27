@@ -4,28 +4,30 @@
 	<GeneDef>
 		<defName>Pixayo_KoboldClaws</defName>
 		<label>kobold claws</label>
-		<description>for mining and cutting</description>
+		<description>Hard, dark claws capable of chipping through solid rock.</description>
 		<iconPath>UI/GeneIcons/Gene_KoboldClaws</iconPath>
 		<biostatCpx>1</biostatCpx>
 		<biostatMet>-1</biostatMet>
 		<displayCategory>Miscellaneous</displayCategory>
 		<displayOrderInCategory>0</displayOrderInCategory>
-		
-		<customEffectDescriptions>
-			<li>Causes cuts when using unarmed attacks.</li>
-		</customEffectDescriptions>
+		<statOffsets>
+			<MiningSpeed>0.10</MiningSpeed>
+		</statOffsets>
 		<capMods>
 			<li>
 				<capacity>Manipulation</capacity>
 				<postFactor>0.95</postFactor>
 			</li>
 		</capMods>
+		<customEffectDescriptions>
+			<li>Causes cuts when using unarmed attacks.</li>
+		</customEffectDescriptions>
 		
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
 				<hediffsToBodyParts>
 					<li>
-						<hediff>Pixayo_KoboldClaws</hediff>
+						<hediff>KoboldClaws</hediff>
 						<bodyparts>
 							<li>Hand</li>
 							<li>Hand</li>

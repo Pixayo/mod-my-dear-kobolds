@@ -4,7 +4,7 @@
 	<!-- Will be replaced if modlist contains Alpha Genes -->
 
 	<GeneDef>
-		<defName>Pixayo_Smaller</defName>
+		<defName>Pixayo_SmallerBodySize</defName>
 		<label>smaller</label>
 		<description>Carriers of this gene have a smaller body size than usual. This has its advantages and disadvantages.</description>
 		<iconPath>UI/GeneIcons/Gene_KoboldScale</iconPath>
