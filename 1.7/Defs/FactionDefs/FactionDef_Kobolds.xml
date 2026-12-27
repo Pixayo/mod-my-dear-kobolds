@@ -6,16 +6,16 @@
     <label>Kobold Subterranean Society</label>
     <description>A resilient civilization of small, reptilian humanoids hailing from vast subterranean cavern systems deep within the planet's crust. Accustomed to surviving beneath towering, moss-lit caves alongside far larger predators, they rely on tight tunnels, collective tactics, and divided labor to endure.\n\nAges ago, they breached the earth and made first contact with the surface. Now operating with industrial-grade equipment, these kobolds approach the world above as just another dangerous layer to be mapped.</description>
     <colorSpectrum>
-      <li>(0.3, 0.7, 0.9)</li>
-      <li>(0.2, 0.5, 0.7)</li>
+      <li>(0.9, 0.45, 0.1)</li>
+      <li>(0.7, 0.3, 0.05)</li>
     </colorSpectrum>
     <maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
     <factionIconPath>UI/FactionIcons/KoboldSettlement</factionIconPath>
     <xenotypeSet Inherit="False">
       <xenotypeChances>
-        <Pixayo_Kobold>0.9</Pixayo_Kobold>
-        <VRESaurids_Saurid>0.05</VRESaurids_Saurid>
-        <Dirtmole>0.05</Dirtmole>
+        <Pixayo_Kobold>0.8</Pixayo_Kobold>
+        <VRESaurids_Saurid>0.1</VRESaurids_Saurid>
+        <Dirtmole>0.1</Dirtmole>
       </xenotypeChances>
     </xenotypeSet>
   </FactionDef>
