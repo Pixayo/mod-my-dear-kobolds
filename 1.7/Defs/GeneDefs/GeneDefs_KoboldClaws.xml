@@ -1,15 +1,13 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-	<GeneDef>
+	<GeneDef ParentName="GeneHandsBase">
 		<defName>Pixayo_KoboldClaws</defName>
 		<label>kobold claws</label>
 		<description>Carriers of this gene have hard, dark claws capable of chipping through solid rock.</description>
 		<iconPath>UI/GeneIcons/Gene_KoboldClaws</iconPath>
 		<biostatCpx>1</biostatCpx>
 		<biostatMet>-1</biostatMet>
-		<displayCategory>Miscellaneous</displayCategory>
-		<displayOrderInCategory>0</displayOrderInCategory>
 		<statOffsets>
 			<MiningSpeed>0.10</MiningSpeed>
 		</statOffsets>
@@ -20,14 +18,14 @@
 			</li>
 		</capMods>
 		<customEffectDescriptions>
-			<li>Causes cuts when using unarmed attacks.</li>
+			<li>Causes deep cuts when using unarmed attacks.</li>
 		</customEffectDescriptions>
 		
 		<modExtensions>
 			<li Class="VEF.Genes.GeneExtension">
 				<hediffsToBodyParts>
 					<li>
-						<hediff>KoboldClaws</hediff>
+						<hediff>Pixayo_KoboldClaws</hediff>
 						<bodyparts>
 							<li>Hand</li>
 							<li>Hand</li>

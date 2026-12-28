@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Ears -->
+
+  <GeneDef ParentName="GeneEarsBase">
+    <defName>Pixayo_KoboldEars</defName>
+    <label>kobold ears</label>
+    <description>Carriers of this gene grow long, floppy hound-like ears.</description>
+    <iconPath>UI/GeneIcons/Gene_KoboldEars</iconPath>
+    <renderNodeProperties>
+      <li>
+        <nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+        <workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+        <texPath>Things/Pawn/Humanlike/HeadAttachments/KoboldEars/KoboldEars</texPath>
+        <colorType>Skin</colorType>
+        <parentTagDef>Head</parentTagDef>
+        <useSkinShader>true</useSkinShader>
+        <useRottenColor>true</useRottenColor>
+        <rotDrawMode>Fresh, Rotting</rotDrawMode>
+        <drawData>
+          <defaultData>
+            <layer>54</layer>
+          </defaultData>
+        </drawData>
+      </li>
+    </renderNodeProperties>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>flop</symbol></li>
+        <li><symbol>flap</symbol></li>
+        <li><symbol>dog</symbol></li>
+        <li><symbol>droop</symbol></li>
+        <li><symbol>sag</symbol></li>
+      </prefixSymbols>
+      <suffixSymbols>
+        <li><symbol>hound</symbol></li>
+        <li><symbol>ear</symbol></li>
+      </suffixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+</Defs>

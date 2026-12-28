@@ -1,1 +1,49 @@
 <?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <!-- Tail -->
+
+    <GeneDef ParentName="GeneTailBase">
+        <defName>Pixayo_KoboldTail</defName>
+        <label>kobold tail</label>
+        <description>Carriers of this gene grow a ...</description>
+        <iconPath>UI/GeneIcons/Gene_KoboldTail</iconPath>
+        <iconColor>(0.75, 0.75, 0.75)</iconColor>
+        <displayOrderInCategory>1000</displayOrderInCategory>
+        <biostatCpx>1</biostatCpx>
+        <biostatMet>0</biostatMet>
+        <renderNodeProperties>
+            <li>
+                <workerClass>PawnRenderNodeWorker_AttachmentBody</workerClass>
+                <texPath>Things/Pawn/Humanlike/BodyAttachments/KoboldTail/KoboldTail</texPath>
+                <colorType>Skin</colorType>
+                <overrideMeshSize>(1, 1)</overrideMeshSize>
+                <parentTagDef>Body</parentTagDef>
+                <rotDrawMode>Fresh, Rotting</rotDrawMode>
+                <drawData>
+                    <scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+                    <defaultData>
+                        <layer>-2</layer>
+                    </defaultData>
+                    <!-- I'm so confused... I can't understand how offset works >:( -->
+					<dataNorth>
+						<offset>(0, 0, -0.2)</offset>
+						<layer>90</layer>
+					</dataNorth>
+					<dataSouth>
+						<offset>(0.1, 0, -0.2)</offset>
+					</dataSouth>
+                    <dataEast>
+                        <offset>(-0.23, 0, -0.08)</offset>
+                    </dataEast>
+                    <dataWest>
+                        <offset>(0.23, 0, -0.08)</offset>
+                    </dataWest>
+                </drawData>
+            </li>
+        </renderNodeProperties>
+    </GeneDef>
+
+    <!-- Horns -->
+
+</Defs>

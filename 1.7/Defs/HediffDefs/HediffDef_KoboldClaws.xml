@@ -2,10 +2,13 @@
 <Defs>
 
   <HediffDef>
-    <defName>HediffDef_KoboldClaws</defName>
+    <defName>Pixayo_KoboldClaws</defName>
     <label>kobold claws</label>
     <description>Hard, dark claws capable of chipping through solid rock.</description>
     <hediffClass>HediffWithComps</hediffClass>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
     <isBad>false</isBad>
     <comps>
       <li Class="HediffCompProperties_VerbGiver">

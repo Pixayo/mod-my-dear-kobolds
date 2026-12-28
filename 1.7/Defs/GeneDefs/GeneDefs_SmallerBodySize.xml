@@ -7,7 +7,8 @@
 		<defName>Pixayo_SmallerBodySize</defName>
 		<label>smaller</label>
 		<description>Carriers of this gene have a smaller body size than usual. This has its advantages and disadvantages.</description>
-		<iconPath>UI/GeneIcons/Gene_KoboldScale</iconPath>
+		<!-- I'm using the Biotech icon for this -->
+		<iconPath>UI/Icons/Genes/Gene_BodyStandard</iconPath>
 		<biostatCpx>1</biostatCpx>
 		<biostatMet>-1</biostatMet>
 		<displayCategory>Miscellaneous</displayCategory>
