@@ -2,9 +2,10 @@
 
 - [x] Ears (finished. They look good, but without the horns the kobolds just look... weird...)
 - [x] Tail (finished, but I'm not satisfied...)
-- [ ] Horns (Def and Texture needed)
-- [ ] Fix texture file tree (Icon folder + update every iconpath)
+- [x] Horns (Def and Texture needed)
+- [x] Fix texture file tree (Icon folder + update every iconpath)
 - [ ] Improve description of genes, faction, etc
+- [ ] Modify tail offset for different body types
 
 ## Future
 
