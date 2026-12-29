@@ -1,26 +1,13 @@
-## Things todo
-
-- Graphics for:
-    - [ ] tail
-    - [ ] horns
-    - [ ] ears
-    - [ ] UI
-    - [x] Faction
-    - [x] Xenotype
-- Genes:
-    - [x] smaller (with AG patch)
-    - [x] kobold claws
-    - [x] kobold scales
-- Cosmetics Genes: 
-    - [ ] tail
-    - [ ] horns
-    - [ ] ears
-
 ## Notes
 
-- Make the "small" gene reduce bodysize
+- [x] Ears (finished. They look good, but without the horns the kobolds just look... weird...)
+- [x] Tail (finished, but I'm not satisfied...)
+- [ ] Horns (Def and Texture needed)
 
-## Mods ID
+## Future
 
-- Alpha: 2891845502
-- Cos.G: 2880942803
+Maybe I should make custom heads for kobolds...
+
+I want to customize the kobold faction too...
+
+And improve the descriptions of genes and other stuffs. 

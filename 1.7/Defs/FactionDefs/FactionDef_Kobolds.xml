@@ -13,9 +13,9 @@
     <factionIconPath>UI/FactionIcons/KoboldSettlement</factionIconPath>
     <xenotypeSet Inherit="False">
       <xenotypeChances>
-        <Pixayo_Kobold>0.8</Pixayo_Kobold>
+        <Pixayo_Kobold>0.825</Pixayo_Kobold>
         <VRESaurids_Saurid>0.1</VRESaurids_Saurid>
-        <Dirtmole>0.1</Dirtmole>
+        <Dirtmole>0.075</Dirtmole>
       </xenotypeChances>
     </xenotypeSet>
   </FactionDef>
