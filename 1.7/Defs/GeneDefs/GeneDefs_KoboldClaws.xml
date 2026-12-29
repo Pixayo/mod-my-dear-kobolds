@@ -5,7 +5,7 @@
 		<defName>Pixayo_KoboldClaws</defName>
 		<label>kobold claws</label>
 		<description>Carriers of this gene have hard, dark claws capable of chipping through solid rock.</description>
-		<iconPath>UI/GeneIcons/Gene_KoboldClaws</iconPath>
+		<iconPath>UI/Icons/Genes/Gene_KoboldClaws</iconPath>
 		<biostatCpx>1</biostatCpx>
 		<biostatMet>-1</biostatMet>
 		<statOffsets>

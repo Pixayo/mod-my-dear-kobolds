@@ -7,7 +7,7 @@
         <defName>Pixayo_KoboldTail</defName>
         <label>kobold tail</label>
         <description>Carriers of this gene grow a ...</description>
-        <iconPath>UI/GeneIcons/Gene_KoboldTail</iconPath>
+        <iconPath>UI/Icons/Genes/Gene_KoboldTail</iconPath>
         <iconColor>(0.75, 0.75, 0.75)</iconColor>
         <displayOrderInCategory>1000</displayOrderInCategory>
         <biostatCpx>1</biostatCpx>

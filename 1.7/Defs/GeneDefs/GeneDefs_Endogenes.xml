@@ -7,7 +7,7 @@
     <defName>Pixayo_KoboldEars</defName>
     <label>kobold ears</label>
     <description>Carriers of this gene grow long, floppy hound-like ears.</description>
-    <iconPath>UI/GeneIcons/Gene_KoboldEars</iconPath>
+    <iconPath>UI/Icons/Genes/Gene_KoboldEars</iconPath>
     <renderNodeProperties>
       <li>
         <nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
@@ -46,7 +46,7 @@
       <defName>Pixayo_KoboldHorns</defName>
       <label>kobold horns</label>
       <description></description>
-      <iconPath>UI/GeneIcons/Gene_KoboldHorns</iconPath>
+      <iconPath>UI/Icons/Genes/Gene_KoboldHorns</iconPath>
       <renderNodeProperties>
         <li>
           <nodeClass>PawnRenderNode_AttachmentHead</nodeClass>

@@ -10,7 +10,7 @@
       <li>(0.7, 0.3, 0.05)</li>
     </colorSpectrum>
     <maxConfigurableAtWorldCreation>9999</maxConfigurableAtWorldCreation>
-    <factionIconPath>UI/FactionIcons/KoboldSettlement</factionIconPath>
+    <factionIconPath>World/WorldObjects/Expanding/KoboldSettlement</factionIconPath>
     <xenotypeSet Inherit="False">
       <xenotypeChances>
         <Pixayo_Kobold>0.825</Pixayo_Kobold>
