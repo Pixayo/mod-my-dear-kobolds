@@ -6,7 +6,7 @@
 - [x] Fix texture file tree (Icon folder + update every iconpath)
 - [ ] Improve description of genes, faction, etc
 - [ ] Modify tail offset for different body types
-- [ ] Make more Horns types for visual diversity
+- [x] Make more Horns types for visual diversity
 
 ## Future
 
