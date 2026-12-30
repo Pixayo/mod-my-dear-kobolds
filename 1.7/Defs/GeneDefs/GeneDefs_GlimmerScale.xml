@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- Glimmery Scales -->
+
+	<!-- TODO: -->
+	<!-- Sprites for: Body types, Heads, and Gene Icon -->
+
+	<GeneDef>
+		<defName>Pixayo_GlimmerScale</defName>
+		<label>glimmery scales</label>
+		<labelShortAdj>scaleskinned</labelShortAdj>
+		<description>Carriers of this gene grow ...</description>
+		<biostatCpx>1</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<displayCategory>Miscellaneous</displayCategory>
+		<displayOrderInCategory>400</displayOrderInCategory>
+		<!-- TODO: icon for glimmer scale -->
+		<iconPath>UI/Icons/Genes/Gene_GlimmerScale</iconPath>
+		<iconColor>(0.75, 0.75, 0.75)</iconColor>
+
+		<exclusionTags>
+			<li>Skin</li>
+			<li>Fur</li>
+		</exclusionTags>
+		<forcedHeadTypes>
+			<li>Pixayo_KoboldHead_Average</li>
+			<li>Pixayo_KoboldHead_Narrow</li>
+		</forcedHeadTypes>
+		<skinIsHairColor>false</skinIsHairColor>
+		<tattoosVisible>true</tattoosVisible>
+
+		<!-- <renderNodeProperties>
+			<li>
+				<nodeClass>PawnRenderNode_Fur</nodeClass>
+				<workerClass>PawnRenderNodeWorker_Fur</workerClass>
+				<baseLayer>5</baseLayer>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<colorType>Skin</colorType>
+				<parentTagDef>Body</parentTagDef>
+			</li>
+		</renderNodeProperties> -->
+
+		<statOffsets>
+			<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+		</statOffsets>
+		<missingGeneRomanceChanceFactor>0.2</missingGeneRomanceChanceFactor>
+
+		<modExtensions>
+			<li Class="VEF.Genes.GeneExtension">
+				<useSkinColorForFur>True</useSkinColorForFur>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+</Defs>

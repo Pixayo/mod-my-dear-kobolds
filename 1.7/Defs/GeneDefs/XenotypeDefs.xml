@@ -11,23 +11,26 @@
     <inheritable>true</inheritable>
     <combatPowerFactor>1.0</combatPowerFactor>
     <genes>
-      <!-- patch: AG_SmallerBodySize -->
       <li>Pixayo_SmallerBodySize</li>
+      <li>Pixayo_GlimmerScale</li>
+      <li>Pixayo_KoboldHornsA</li>
+      <li>Pixayo_KoboldHornsB</li>
       <li>Pixayo_KoboldClaws</li>
-      <li>Pixayo_KoboldHorns</li>
       <li>Pixayo_KoboldEars</li>
       <li>Pixayo_KoboldTail</li>
+
       <li>VRESaurids_LizardVoice</li>
       <li>VRESaurids_ColdBlooded</li>
       <li>VRESaurids_Pheromones</li>
-      <li>VRESaurids_ScaleSkin</li>
 			<li>VRESaurids_Oviparous</li>
+
       <li>AptitudeStrong_Mining</li>
       <li>StrongStomach</li>
       <li>Superclotting</li>
       <li>CaveDweller</li>
       <li>DarkVision</li>
       <li>Delicate</li>
+
 			<li>Beard_NoBeardOnly</li>
       <li>Hair_BaldOnly</li>
       <li>Skin_SheerWhite</li>

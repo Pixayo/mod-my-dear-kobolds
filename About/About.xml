@@ -4,7 +4,6 @@
     <author>Pixayo</author>
     <packageId>pixayo.mydearkobolds</packageId>
     <description>Add the kobold xenotype.</description>
-    <modIconPath IgnoreIfNoMatchingField="True">UI/Icons/Xenotypes/Kobold</modIconPath>
     <supportedVersions>
         <li>1.6</li>
         <li>1.7</li>
@@ -22,7 +21,7 @@
     </modDependencies>
     <loadAfter>
         <li>Ludeon.RimWorld.Biotech</li>
-        <li>sarg.alphagenes</li>
         <li>vanillaracesexpanded.saurid</li>
+        <li>sarg.alphagenes</li>
     </loadAfter>
 </ModMetaData>

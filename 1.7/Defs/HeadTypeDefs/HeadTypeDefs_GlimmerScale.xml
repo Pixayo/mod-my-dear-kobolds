@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+	<HeadTypeDef ParentName="AverageBase">
+		<defName>Pixayo_KoboldHead_Average</defName>
+		<graphicPath>Things/Pawn/Humanlike/Heads/Kobold_Average_Normal</graphicPath>
+		<randomChosen>false</randomChosen>
+		<gender>None</gender>
+		<requiredGenes>
+			<li>Pixayo_GlimmerScale</li>
+		</requiredGenes>
+	</HeadTypeDef>
+
+	<HeadTypeDef ParentName="NarrowBase">
+		<defName>Pixayo_KoboldHead_Narrow</defName>
+		<graphicPath>Things/Pawn/Humanlike/Heads/Kobold_Narrow_Normal</graphicPath>
+		<randomChosen>false</randomChosen>
+		<gender>None</gender>
+		<requiredGenes>
+			<li>Pixayo_GlimmerScale</li>
+		</requiredGenes>
+	</HeadTypeDef>
+
+</Defs>
