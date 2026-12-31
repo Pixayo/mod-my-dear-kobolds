@@ -6,12 +6,16 @@
     <GeneDef ParentName="GeneTailBase">
         <defName>Pixayo_KoboldTail</defName>
         <label>kobold tail</label>
-        <description>Carriers of this gene grow a ...</description>
+        <description>Carriers of this gene grow a muscular, tapering lizard tail used for balance.</description>
         <iconPath>UI/Icons/Genes/Gene_KoboldTail</iconPath>
         <iconColor>(0.75, 0.75, 0.75)</iconColor>
         <displayOrderInCategory>1000</displayOrderInCategory>
         <biostatCpx>1</biostatCpx>
         <biostatMet>0</biostatMet>
+        <statOffsets>
+          <MoveSpeed>0.05</MoveSpeed>
+        </statOffsets>
+
         <renderNodeProperties>
             <li>
                 <workerClass>PawnRenderNodeWorker_AttachmentBody</workerClass>

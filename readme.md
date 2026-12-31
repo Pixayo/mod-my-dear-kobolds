@@ -6,12 +6,12 @@
 
 ## Notes
 
-- [ ] Improve description of genes, faction, etc
+- [x] Improve description of genes, faction, etc
 - [ ] Make the tail don't look weird
 - [x] Update the kobold claws to apply effects with hediffs, and not genes
-- [x] Remove the Cold blooded gene
+- [x] Replace the Cold blooded gene
 - [x] Patch for VRE Saurid
-- [ ] (bug) Make the kobold xenotype icon selectable when creating other xenotypes
+- [ ] Make the kobold xenotype icon selectable when creating other xenotypes
 
 ## Future
 

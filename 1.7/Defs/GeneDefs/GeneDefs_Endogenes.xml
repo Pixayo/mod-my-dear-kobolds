@@ -63,7 +63,7 @@
   <GeneDef ParentName="GeneHeadboneBase">
       <defName>Pixayo_KoboldHornsA</defName>
       <label>kobold horns</label>
-      <description></description>
+      <description>Carriers of this gene grow small, sturdy horns.</description>
       <iconPath>UI/Icons/Genes/Gene_KoboldHornsA</iconPath>
       <renderNodeProperties>
         <li>
@@ -87,7 +87,7 @@
   <GeneDef ParentName="GeneHeadboneBase">
       <defName>Pixayo_KoboldHornsB</defName>
       <label>long kobold horns</label>
-      <description></description>
+      <description>Carriers of this gene grow long, curving horns.</description>
       <iconPath>UI/Icons/Genes/Gene_KoboldHornsB</iconPath>
       <renderNodeProperties>
         <li>
