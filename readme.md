@@ -4,13 +4,14 @@
 
 > "I couldn’t find a mod that implemented Kobolds the way I wanted, so I made one myself." -me
 
-This mod relies on **Vanilla Races Expanded – Saurid** for some of its features, so it won’t work without it.
-
 ## Notes
 
 - [ ] Improve description of genes, faction, etc
-- [ ] Make the tail don't look weird.
-- [x] Update the kobold claws to apply effects with hediffs, and not genes.
+- [ ] Make the tail don't look weird
+- [x] Update the kobold claws to apply effects with hediffs, and not genes
+- [x] Remove the Cold blooded gene
+- [x] Patch for VRE Saurid
+- [ ] (bug) Make the kobold xenotype icon selectable when creating other xenotypes
 
 ## Future
 

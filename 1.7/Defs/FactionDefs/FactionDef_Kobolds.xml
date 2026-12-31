@@ -13,9 +13,9 @@
     <factionIconPath>World/WorldObjects/Expanding/KoboldSettlement</factionIconPath>
     <xenotypeSet Inherit="False">
       <xenotypeChances>
-        <Pixayo_Kobold>0.825</Pixayo_Kobold>
-        <VRESaurids_Saurid>0.1</VRESaurids_Saurid>
-        <Dirtmole>0.075</Dirtmole>
+        <Pixayo_Kobold>0.85</Pixayo_Kobold>
+        <Dirtmole>0.15</Dirtmole>
+        <!-- <VRESaurids_Saurid>0.075</VRESaurids_Saurid> -->
       </xenotypeChances>
     </xenotypeSet>
   </FactionDef>

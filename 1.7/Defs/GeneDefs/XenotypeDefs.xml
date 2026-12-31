@@ -4,7 +4,12 @@
   <XenotypeDef>
     <defName>Pixayo_Kobold</defName>
     <label>Kobold</label>
-    <description>Small, reptilian humanoids bearing colorful scales, horns, long drooping ears, dark claws, and glowing eyes, kobolds are built for life in warm, humid cavern networks. They thrive in dim, confined spaces, relying on keen night vision, natural digging instincts, and collective effort to survive alongside far larger creatures. Though quick to recover from wounds and adaptable to harsh subterranean diets, they are physically fragile on their own and depend on group coordination when facing threats in the open.</description>
+    <description>Small, reptilian humanoids bearing colorful scales, horns, long drooping ears, dark claws, and glowing eyes, kobolds are built for life in warm, humid cavern networks.
+    
+    They thrive in dim, confined spaces, relying on natural night vision and digging instincts to evade far larger creatures. Though quick to recover from wounds and adaptable to harsh subterranean diets, they are physically fragile on their own and depend on group coordination when facing threats in the open.
+    
+    Kobolds never adapted well to the surface, accustomed to cramped underground spaces, natural light impairs their vision and becomes a mild annoyance. Having lived deep within the crust, cold is relatively dangerous to them, as temperatures down there rarely varied and remained constantly high.
+    </description>
     <descriptionShort>Small, reptilian humanoids adapted to humid subterranean life. Fragile alone, they thrive in dim, tight spaces through keen night vision and cooperation.</descriptionShort>
     <iconPath>UI/Icons/Xenotypes/Kobold</iconPath>
 
@@ -19,12 +24,17 @@
       <li>Pixayo_KoboldEars</li>
       <li>Pixayo_KoboldTail</li>
 
+      <!-- Extra genes from VRE_Saurid patch -->
+      <!--
       <li>VRESaurids_LizardVoice</li>
-      <li>VRESaurids_ColdBlooded</li>
       <li>VRESaurids_Pheromones</li>
 			<li>VRESaurids_Oviparous</li>
+      -->
 
+      <li>MinTemp_SmallIncrease</li> <!-- Cold Weakness -->
       <li>AptitudeStrong_Mining</li>
+      <li>AptitudePoor_Cooking</li>
+      <li>UVSensitivity_Mild</li>
       <li>StrongStomach</li>
       <li>Superclotting</li>
       <li>CaveDweller</li>

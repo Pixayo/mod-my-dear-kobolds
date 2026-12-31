@@ -7,7 +7,7 @@
 		<defName>Pixayo_GlimmerScale</defName>
 		<label>glimmery scales</label>
 		<labelShortAdj>scaleskinned</labelShortAdj>
-		<description>Carriers of this gene grow ...</description>
+		<description>Carriers of this gene develop glimmery scales with the texture and toughness of fingernails, though they shatter under heavy impacts.</description>
 		<biostatCpx>1</biostatCpx>
 		<biostatMet>0</biostatMet>
 		<displayCategory>Miscellaneous</displayCategory>
