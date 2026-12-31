@@ -8,6 +8,7 @@
 
 - [ ] Make the tail don't look weird
 - [ ] Make the kobold xenotype icon selectable when creating other xenotypes
+- [x] Buff Kobold claws
 
 ## Future
 
