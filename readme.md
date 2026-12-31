@@ -2,22 +2,18 @@
 
 <img src="About/Preview.png" alt="Mod preview image">
 
+> "I couldn’t find a mod that implemented Kobolds the way I wanted, so I made one myself." -me
+
+This mod relies on **Vanilla Races Expanded – Saurid** for some of its features, so it won’t work without it.
+
 ## Notes
 
-- [x] Ears (finished. They look good, but without the horns the kobolds just look... weird...)
-- [x] Tail (finished, but I'm not satisfied...)
-- [x] Horns (Def and Texture needed)
-- [x] Fix texture file tree (Icon folder + update every iconpath)
 - [ ] Improve description of genes, faction, etc
 - [ ] Make the tail don't look weird.
-- [x] Make more Horns types for visual diversity
+- [x] Update the kobold claws to apply effects with hediffs, and not genes.
 
 ## Future
 
-Maybe I should make custom heads for kobolds...
-
 I want to customize the kobold faction too...
 
-I want to add the tail as a body part...
-
-Maybe create some utility items? Like tail pouches for carry capacity... or tail armor...
+Maybe create some utility items? Like tail pouches for carry capacity...

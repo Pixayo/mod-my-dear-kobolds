@@ -10,17 +10,11 @@
 		<iconPath>UI/Icons/Genes/Gene_KoboldClaws</iconPath>
 		<biostatCpx>1</biostatCpx>
 		<biostatMet>-1</biostatMet>
-		<statOffsets>
-			<MiningSpeed>0.10</MiningSpeed>
-		</statOffsets>
-		<capMods>
-			<li>
-				<capacity>Manipulation</capacity>
-				<postFactor>0.95</postFactor>
-			</li>
-		</capMods>
+    <!-- All effects are applied with a hediff -->
 		<customEffectDescriptions>
-			<li>Causes deep cuts when using unarmed attacks.</li>
+      <li>Slightly improves mining speed.</li>
+			<li>Inflicts deep cuts in unarmed attacks.</li>
+      <li>Effects are lost if the hands are destroyed or replaced by bionic implants.</li>
 		</customEffectDescriptions>
 		
 		<modExtensions>
