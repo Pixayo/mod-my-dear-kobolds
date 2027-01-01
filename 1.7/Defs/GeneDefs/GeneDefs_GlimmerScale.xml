@@ -7,9 +7,9 @@
 		<defName>Pixayo_GlimmerScale</defName>
 		<label>glimmery scales</label>
 		<labelShortAdj>scaleskinned</labelShortAdj>
-		<description>Carriers of this gene develop glimmery scales with the texture and toughness of fingernails, though they shatter under heavy impacts.</description>
+		<description>Carriers of this gene develop glimmery scales with the texture and toughness of fingernails, though they shatter under heavy impacts.\n\nThe scales covering the body are waterproof, preventing negative thoughts from getting wet.</description>
 		<biostatCpx>1</biostatCpx>
-		<biostatMet>0</biostatMet>
+		<biostatMet>-1</biostatMet>
 		<displayCategory>Miscellaneous</displayCategory>
 		<displayOrderInCategory>400</displayOrderInCategory>
 		<iconPath>UI/Icons/Genes/Gene_GlimmerScale</iconPath>
@@ -39,7 +39,7 @@
 		</renderNodeProperties> -->
 
 		<statOffsets>
-			<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+			<ArmorRating_Sharp>0.2</ArmorRating_Sharp>
 		</statOffsets>
 		<missingGeneRomanceChanceFactor>0.2</missingGeneRomanceChanceFactor>
 
