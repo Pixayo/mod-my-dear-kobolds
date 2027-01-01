@@ -6,8 +6,9 @@
 
 ## Notes
 
+- [ ] Improve descriptions again
 - [ ] Make the tail don't look weird
-- [ ] Make the kobold xenotype icon selectable when creating other xenotypes
+- [x] Make the kobold xenotype icon selectable when creating other xenotypes
 - [x] Buff Kobold claws
 - [x] Buff Glimmery Scales armor bonus to reduce Kobold casualties
 - [x] Glimmery scales prevent the "Soaking Wet" thought

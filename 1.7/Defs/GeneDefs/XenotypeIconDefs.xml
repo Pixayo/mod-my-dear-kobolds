@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+	<XenotypeIconDef>
+		<defName>Pixayo_Kobold</defName>
+		<texPath>UI/Icons/Xenotypes/Kobold</texPath>
+	</XenotypeIconDef>
+
+</Defs>

@@ -10,7 +10,6 @@
 		<iconPath>UI/Icons/Genes/Gene_KoboldClaws</iconPath>
 		<biostatCpx>1</biostatCpx>
 		<biostatMet>0</biostatMet>
-    <!-- All effects are applied with a hediff -->
 		<customEffectDescriptions>
       <li>Slightly improves mining speed.</li>
 			<li>Inflicts deep cuts in unarmed attacks.</li>
