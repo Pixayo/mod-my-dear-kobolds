@@ -6,12 +6,13 @@
 
 ## Notes
 
-- [ ] Improve descriptions again
-- [ ] Make the tail don't look weird
-- [x] Make the kobold xenotype icon selectable when creating other xenotypes
-- [x] Buff Kobold claws
-- [x] Buff Glimmery Scales armor bonus to reduce Kobold casualties
-- [x] Glimmery scales prevent the "Soaking Wet" thought
+- [x] Small changes to the kobold faction
+- [x] New faction icon
+- [x] New glimmer scale icon
+- [x] Improve descriptions again
+
+- [ ] New cosmetics
+- [ ] Implement custom body sprites
 
 ## Future
 
